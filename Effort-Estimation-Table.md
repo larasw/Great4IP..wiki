@@ -7,4 +7,5 @@ Sprint 1:
 - US-02: Manage Schedule Data
 - US-03: User's Sign Up
 - US-04: User's Login
+
 Total Effort: 26
